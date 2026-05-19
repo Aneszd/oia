@@ -9,6 +9,13 @@ import {
   X,
 } from 'lucide-react'
 
+/* ─── asset imports (Vite resolves & fingerprints these at build time) ─── */
+import imgLogo  from './assets/oialogo-removebg-preview.png'
+import imgHero  from './assets/o1.png'
+import imgCard1 from './assets/card12Img.png'
+import imgCard2 from './assets/card3.png'
+import imgCard3 from './assets/card11.png'
+import imgAbout from './assets/p2.png'
 /* ─── brand tokens ─── */
 const BLUE = '#1E5B8C'
 const CREAM = '#F5EFE6'
@@ -64,21 +71,21 @@ const MENU_ITEMS = [
     title: ' Sale Box',
     desc: 'The King of street food in mini version. A unique mix of burgers 🍔, tacos 🌮, hot dogs 🌭, croissants 🥐 and mini-kebda 🍢 in a separate box to share,in oia✨',
     tag: '100% Salty Pleasure',
-    img: '../src/assets/card12.png',
+    img: imgCard1,
   },
 
   {
     title: 'Sweet Box',
     desc: 'Crepes🥞, waffles🧇 ,Cookie🍪and gourmet pastries to satisfy all your sweet cravings in oia✨.',
     tag: 'The Gourmet Corner',
-    img: '../src/assets/card3.png',
+    img: imgCard2,
   },
 
   {
     title: 'Mix & Chill Box ',
     desc: "Can’t decide? Get the best of both worlds. A unique mix of your favorite mini-savories🍔 and sweet🥞 desserts in one single box,in oia✨",
     tag: 'The Best of Both Worlds',
-    img: '../src/assets/card11.png',
+    img: imgCard3,
   },
 ]
 
@@ -117,7 +124,7 @@ export default function OIA() {
           {/* Logo */}
           <a href="#" className="flex items-center select-none">
             <img
-              src="../src/assets/oialogo-removebg-preview.png"
+              src={imgLogo}
               alt="OIA"
               className="h-10 w-auto object-contain"
             />
@@ -233,7 +240,7 @@ export default function OIA() {
         {/* Background */}
         <div className="absolute inset-0 z-0">
           <img
-            src="../src/assets/o1.png"
+            src={imgHero}
             alt="OIA restaurant interior"
             className="w-full h-full object-cover"
           />
@@ -495,7 +502,7 @@ export default function OIA() {
               }}
             >
               <img
-                src="../src/assets/p2.png"
+                src={imgAbout}
                 alt="OIA restaurant ambiance"
                 className="w-full h-full object-cover"
                 loading="lazy"
@@ -643,7 +650,7 @@ export default function OIA() {
             >
               <a href="#" className="flex items-center select-none">
                 <img
-                  src="../src/assets/oialogo-removebg-preview.png"
+                  src={imgLogo}
                   alt="OIA"
                   className="h-10 w-auto object-contain"
                 />
